@@ -2,3 +2,8 @@
 /presntacion_reto_lossia.pptx
 __pycache__/
 .ipynb_checkpoints/
+
+# Secretos y configuración local (no subir)
+.streamlit/secrets.toml
+.DS_Store
+.vscode/
